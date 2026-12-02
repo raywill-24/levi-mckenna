@@ -1,0 +1,62 @@
+Player:
+    Add 1 additional player stat
+    Create a method that modifies the player stat through the use of an item
+
+
+Items:
+    Create an Item class - Item's name description. and weight
+    Player must be able to pick up items from a room
+    The item must be added to the player's inventory and removed from the room
+    Player's carry weight must be evaluated and updated
+    Must be able to drop an item back into the room
+
+    key
+    
+    
+
+Rooms:
+      
+    home:
+        Starting room
+        Contains 3 items
+        Introduction
+        
+    tmp
+    
+    varLog
+    
+    bin
+    
+    sandbox
+    
+    root
+    
+    gateway:
+        End room
+    
+Commands:
+    Grab:
+        Moves item from it's directory into the user's home
+    
+    Look:
+    
+    Drop:
+        Drops/moves item from the user's home directory and drops it into the current room's/directory's invetory
+
+    CD:
+        Changes the current directory
+        
+        
+        
+Game Class:
+
+Miscellaneous:
+    Class- and method-level Javadoc is required for all student-defined classes and methods
+    Accessor and mutator methods are not required unless data validation or formatting is involved
+    Basic error handling for user input must be included
+    
+    
+    
+    SSH ip or hostname 
+    scripts to kill tasks to lower cpu temp
+    hashcat increases temp

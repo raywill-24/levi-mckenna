@@ -1,0 +1,27 @@
+#BlueJ class context
+#Mon Nov 30 01:47:58 EST 2026
+comment0.target=Item
+comment0.text=\n Class Item - represents an item in the  game.\n\n @author Ray Campbell\n @version 11/17/26\n
+comment1.params=name description weight statEffect fileContents
+comment1.target=Item(java.lang.String, java.lang.String, int, int, java.lang.String)
+comment1.text=\n Constructor for an item that has a stat effect and file contents.\n \n @param name The name of the item.\n @param description A description of the item.\n @param weight The size of the item in MB.\n @param statEffect How much the item changes temperature when used.\n @param fileContents What prints when you cat the item.\n
+comment10.params=statEffect
+comment10.target=void setStatEffect(int)
+comment11.target=java.lang.String getFileContents()
+comment12.params=fileContents
+comment12.target=void setFileContents(java.lang.String)
+comment2.params=name description weight fileContents
+comment2.target=Item(java.lang.String, java.lang.String, int, java.lang.String)
+comment2.text=\n Constructor for a regular item with no stat effect.\n \n @param name The name of the item.\n @param description A description of the item.\n @param weight The size of the item in MB.\n @param fileContents What prints when you cat the item.\n
+comment3.target=java.lang.String getName()
+comment4.params=name
+comment4.target=void setName(java.lang.String)
+comment5.target=java.lang.String getDescription()
+comment6.params=description
+comment6.target=void setDescription(java.lang.String)
+comment7.target=int getWeight()
+comment8.params=weight
+comment8.target=void setWeight(int)
+comment8.text=\n Set the weight of the item in MB\n @param weight The new weight in MB.\n
+comment9.target=int getStatEffect()
+numComments=13
